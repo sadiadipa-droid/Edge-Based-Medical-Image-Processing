@@ -1,0 +1,11 @@
+jupyterlab
+ipykernel
+numpy
+pandas
+opencv-python-headless
+scipy
+scikit-image
+matplotlib>=3.9,<3.11
+Pillow
+tabulate
+kagglehub
